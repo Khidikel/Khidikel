@@ -3,7 +3,6 @@
   <img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="600" height="300"/>
 </div>
 
-* I'm manual QEngineer from Saint-P;
 * I've been working at QA;
 * Contacts:
   * Email: helehahidikel@gmail.com
